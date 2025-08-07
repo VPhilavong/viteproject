@@ -1,0 +1,46 @@
+{
+  "id": "session_1754540942217_rfon1gwrt",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Create a simple login form with email and password",
+      "timestamp": "2025-08-07T06:41:28.813Z"
+    },
+    {
+      "role": "assistant",
+      "content": "<div className=\"p-4 bg-gray-100 rounded\">\n  <!-- Generated component -->\n  <p>Component generated from template</p>\n</div>",
+      "timestamp": "2025-08-07T06:41:28.813Z",
+      "metadata": {
+        "provider": "static_templates",
+        "complexity": "simple",
+        "duration": 3,
+        "fallbackUsed": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "make a user profile page",
+      "timestamp": "2025-08-07T08:51:44.518Z"
+    },
+    {
+      "role": "assistant",
+      "content": "<div className=\"p-4 bg-gray-100 rounded\">\n  <!-- Generated component -->\n  <p>Component generated from template</p>\n</div>",
+      "timestamp": "2025-08-07T08:51:44.518Z",
+      "metadata": {
+        "provider": "static_templates",
+        "complexity": "simple",
+        "duration": 2,
+        "fallbackUsed": true
+      }
+    }
+  ],
+  "workspacePath": "/home/vphilavong/Projects/test-project-palette",
+  "createdAt": "2025-08-07T04:29:02.217Z",
+  "lastActivity": "2025-08-07T08:51:44.518Z",
+  "preferences": {
+    "preferredProvider": "auto",
+    "enableAnalysis": true,
+    "streamingEnabled": true,
+    "qualityThreshold": "medium"
+  }
+}
